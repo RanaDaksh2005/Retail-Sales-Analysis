@@ -87,6 +87,5 @@ Python · Pandas · NumPy · Matplotlib · Jupyter Notebook
 - The analysis is descriptive: it shows patterns, not causes.
 
 ## Author
-
-**Anshika Rana**, B.Tech CSE (Artificial Intelligence), Indira Gandhi Delhi Technical University for Women  
-GitHub: [@AnshikaRana](https://github.com/AnshikaRana)
+**Daksh Rana**, B.Tech ECE, Guru Gobind Singh Indraprastha University  
+GitHub: [@RanaDaksh2005](https://github.com/RanaDaksh2005)
